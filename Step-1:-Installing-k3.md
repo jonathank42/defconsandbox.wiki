@@ -42,3 +42,13 @@ Reboot the pis
 Installing k3s without servicelb or traefik
 
     curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --disable traefik --disable servicelb"  sh -s -
+
+To add worker nodes, you'll need the token from the controller
+
+    cat /var/lib/rancher/k3s/server/node-token
+
+Take the token and your controller ip, fill out the following and run on each worker node
+
+    curl -sfL https://get.k3s.io | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
+
+
