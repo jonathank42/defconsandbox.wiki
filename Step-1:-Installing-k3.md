@@ -35,10 +35,10 @@ For sanity sake, set the hostnames and ips
     10.1.50.25      pi-k8s-05
     10.1.50.26      pi-k8s-06
 
-Installing k3s without servicelb or traefik
-
-    curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --disable traefik --disable servicelb"  sh -s -
-
 Reboot the pis
 
     sudo reboot
+
+Installing k3s without servicelb or traefik
+
+    curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --disable traefik --disable servicelb"  sh -s -
