@@ -5,3 +5,11 @@ Installing k3s without servicelb or traefik
 Because these are pis, edit the following and add: cgroup_memory=1 cgroup_enable=memory
 
      sudo nano /boot/cmdline.txt
+
+Set the static ips based off the following
+     sudo nano /etc/dhcpcd.conf
+
+     interface eth0
+     static ip_address=10.1.50.0/24
+     static routers=10.1.50.1
+     static domain_name_servers=10.1.20.2
