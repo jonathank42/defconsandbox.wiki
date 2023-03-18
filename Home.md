@@ -1,1 +1,1 @@
-Welcome to the defconsandbox wiki!
+The purpose of this repo is to document my end to end setup of a on-prem kubernetes homelab. I intend to walk through the setup of the bare metal hosts, kuberentes configurations, my home media stack, monitoring, and CICD using github repos. Further expansion will also include kustomize and cert-manager. 
