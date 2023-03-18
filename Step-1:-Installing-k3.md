@@ -30,6 +30,7 @@ Reboot the pis
     sudo reboot
 
 For sanity sake, set the hostnames and ips 
+
     sudo nano /etc/hosts
     10.1.50.21      pi-k8s-01
     10.1.50.22      pi-k8s-02
