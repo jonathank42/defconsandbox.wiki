@@ -12,7 +12,7 @@ Edit the following file to set the static ip
 
 Set the ip with the following template. 
 
-     interface eth0
-     static ip_address=10.1.50.0/24
-     static routers=10.1.50.1
-     static domain_name_servers=10.1.20.2
+    interface eth0
+    static ip_address=10.1.50.0/24
+    static routers=10.1.50.1
+    static domain_name_servers=10.1.20.2
