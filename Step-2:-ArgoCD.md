@@ -11,3 +11,4 @@ To get to the web interface at this point in the setup
 
     kubectl port-forward svc/argocd-server -n argocd 8080:443
 
+We will be connecting to a github repo. In order to do this, create a PAT with 
