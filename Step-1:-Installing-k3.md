@@ -45,7 +45,8 @@ Installing k3s without servicelb or traefik
 
 To add worker nodes, you'll need the token from the controller
 
-    sudo cat /var/lib/rancher/k3s/server/node-token
+    sudo k3s token create
+    sudo k3s token list
 
 Take the token and your controller ip, fill out the following and run on each worker node
 
