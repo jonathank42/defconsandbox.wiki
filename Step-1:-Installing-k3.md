@@ -45,10 +45,12 @@ Installing k3s without servicelb or traefik
 
 To add worker nodes, you'll need the token from the controller
 
-    cat /var/lib/rancher/k3s/server/node-token
+    sudo cat /var/lib/rancher/k3s/server/node-token
 
 Take the token and your controller ip, fill out the following and run on each worker node
 
     curl -sfL https://get.k3s.io | K3S_URL=https://myserver:6443 K3S_TOKEN=mynodetoken sh -
 
+Get the kubernetes config to put your daily driver to interact with the cluster
 
+    sudo cat /etc/rancher/k3s/k3s.yaml
