@@ -29,6 +29,15 @@ Reboot the pis
 
     sudo reboot
 
+For sanity sake, set the hostnames and ips 
+    sudo nano /etc/hosts
+    10.1.50.21      pi-k8s-01
+    10.1.50.22      pi-k8s-02
+    10.1.50.23      pi-k8s-03
+    10.1.50.24      pi-k8s-04
+    10.1.50.25      pi-k8s-05
+    10.1.50.26      pi-k8s-06
+
 Installing k3s without servicelb or traefik
 
     curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --disable traefik --disable servicelb"  sh -s -
