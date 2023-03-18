@@ -25,10 +25,6 @@ Install dependencies needed
 
     sudo apt install iscsi -y
 
-Reboot the pis
-
-    sudo reboot
-
 For sanity sake, set the hostnames and ips 
 
     sudo nano /etc/hosts
@@ -42,3 +38,7 @@ For sanity sake, set the hostnames and ips
 Installing k3s without servicelb or traefik
 
     curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="server --disable traefik --disable servicelb"  sh -s -
+
+Reboot the pis
+
+    sudo reboot
