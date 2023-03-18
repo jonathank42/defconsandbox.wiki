@@ -23,7 +23,7 @@ Update the pis
 
 Install dependencies needed
 
-    sudo apt install iscsi -y
+    sudo apt install nfs-common open-iscsi linux-modules-extra-raspi -y
 
 For sanity sake, set the hostnames and ips 
 
