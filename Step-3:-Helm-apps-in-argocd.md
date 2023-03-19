@@ -8,4 +8,9 @@ Longhorn: https://charts.longhorn.io
 
 Prometheus k8s stack: https://prometheus-community.github.io/helm-charts
 
+There is a large CRD issue at the moment. Due to this the kube-prometheus-stack cannot be installed via argo
+
+    helm install monitoring prometheus-community/kube-prometheus-stack   -n monitoring
+
+
 cert-manager: https://charts.jetstack.io
