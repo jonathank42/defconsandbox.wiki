@@ -7,3 +7,5 @@ Nginx ingress: https://docs.nginx.com/nginx-ingress-controller/installation/inst
 Longhorn: https://charts.longhorn.io
 
 Prometheus k8s stack: https://prometheus-community.github.io/helm-charts
+
+cert-manager: https://charts.jetstack.io
